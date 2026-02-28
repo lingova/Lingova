@@ -1,0 +1,2 @@
+﻿.next/dev/types/validator.ts(5,79): error TS2307: Cannot find module './routes.js' or its corresponding type declarations.
+src/components/checkout/steps/LanguageSelection.tsx(8,8): error TS2613: Module '"C:/Users/nezar/Downloads/Lingova/src/components/ui/Button"' has no default export. Did you mean to use 'import { Button } from "C:/Users/nezar/Downloads/Lingova/src/components/ui/Button"' instead?

@@ -1,0 +1,25 @@
+﻿
+> lingova@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.2.0-canary.32 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 16.2s
+  Running TypeScript ...
+  Finished TypeScript in 14.0s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/29) ...
+RootLayout Mounted
+RootLayout Mounted
+RootLayout Mounted
+RootLayout Mounted
+RootLayout Mounted
+RootLayout Mounted
+RootLayout Mounted
+RootLayout Mounted
+RootLayout Mounted
+RootLayout Mounted
+RootLayout Mounted
+RootLayout Mounted

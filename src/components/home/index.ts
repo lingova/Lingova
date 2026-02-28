@@ -1,0 +1,12 @@
+// Home page components barrel export
+export { default as HeroSection } from './HeroSection'
+export { default as TrustSection } from './TrustSection'
+export { default as AboutSection } from './AboutSection'
+export { default as HowItWorksSection } from './HowItWorksSection'
+export { default as CoursesSection } from './CoursesSection'
+export { default as LiveClassesSection } from './LiveClassesSection'
+export { default as WhyLingovaSection } from './WhyLingovaSection'
+export { default as PricingSection } from './PricingSection'
+export { default as CustomPackageSection } from './CustomPackageSection'
+export { default as CommunitySection } from './CommunitySection'
+export { default as CTASection } from './CTASection'
